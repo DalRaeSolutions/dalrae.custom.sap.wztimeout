@@ -1,0 +1,75 @@
+[
+    {
+      "_version": "3.0",
+      "identification": {
+        "id": "907a2eca-6510-404f-8376-f3812a9434a5",
+        "title": "{{title}}",
+        "entityType": "catalog"
+      },
+      "payload": {
+        "viz": [
+          {
+            "appId": "workzone.timeout.browse",
+            "vizId": "Books-display"            
+          }
+        ]
+      },
+      "texts": [
+        {
+          "locale": "",
+          "textDictionary": {
+            "title": "Home"
+          }
+        }
+      ]
+    },
+    {
+      "_version": "3.0",
+      "identification": {
+        "id": "2cb96092-0245-4240-b48f-e7ae524f7a67",
+        "title": "{{title}}",
+        "entityType": "group"
+      },
+      "payload": {
+        "viz": [
+            {
+                "appId": "workzone.timeout.browse",
+                "vizId": "Books-display"            
+            }
+        ]
+      },
+      "texts": [
+        {
+          "locale": "",
+          "textDictionary": {
+            "title": "Home"
+          }
+        }
+      ]
+    },
+    {
+      "_version": "3.0",
+      "identification": {
+        "id": "DEFAULT",
+        "entityType": "role",
+        "title": "Default"
+      },
+      "payload": {
+        "apps": [
+          {
+            "id": "workzone.timeout.browse"
+          }
+        ],
+        "catalogs": [
+          {
+            "id": "907a2eca-6510-404f-8376-f3812a9434a5"
+          }
+        ],
+        "groups": [
+          {
+            "id": "2cb96092-0245-4240-b48f-e7ae524f7a67"
+          }
+        ]
+      }
+    }
+  ]
