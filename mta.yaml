@@ -10,7 +10,7 @@ build-parameters:
     - builder: custom
       commands:
         - npm ci
-        - npx cds build --production
+        - npx --yes -p @sap/cds-dk@10 cds build --production
 
 modules:
   - name: workzone_timeout-srv

@@ -3,17 +3,19 @@
   "version": "1.0.0",
   "main": "webapp/index.html",
   "scripts": {
-    "build": "ui5 build preload --clean-dest --config ui5-deploy.yaml",
-    "build-local": "ui5 build preload --clean-dest",
-    "start": "ui5 serve"
+    "build": "npx --yes -p @ui5/cli@4 ui5 build preload --clean-dest --config ui5-deploy.yaml",
+    "build-local": "npx --yes -p @ui5/cli@4 ui5 build preload --clean-dest",
+    "start": "npx --yes -p @ui5/cli@4 ui5 serve"
   },
   "devDependencies": {
-    "@ui5/cli": "^4.1.0",
     "ui5-task-zipper": "^3"
   },
   "ui5": {
     "dependencies": [
       "ui5-task-zipper"
     ]
+  },
+  "overrides": {
+    "minimatch": "^11.0.12"
   }
 }
